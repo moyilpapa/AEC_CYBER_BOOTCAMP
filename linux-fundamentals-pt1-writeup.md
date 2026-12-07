@@ -1,10 +1,6 @@
 # Learning to Talk to Linux: My Complete Experience with TryHackMe's Linux Fundamentals (Pt1)
+<img width="1648" height="1016" alt="Screenshot 2026-12-07 191556" src="https://github.com/user-attachments/assets/29cd5b56-239a-49ac-8c13-07ded0fba1a5" />
 
-**Platform:** TryHackMe | **Room:** Linux Fundamentals (Pt1) | **Difficulty:** Easy | **Estimated time:** 15 minutes | **Completed:** December 7, 2026
-
-![TryHackMe Linux Fundamentals (Pt1) room completed at 100%, with all five tasks ticked](images/room-completed.png)
-
-*Proof of completion: the room shows "Room completed: 100%" with all five tasks marked as done.*
 
 
 ## Introduction
