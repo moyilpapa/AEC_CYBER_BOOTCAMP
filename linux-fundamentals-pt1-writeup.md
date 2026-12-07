@@ -6,7 +6,6 @@
 
 *Proof of completion: the room shows "Room completed: 100%" with all five tasks marked as done.*
 
----
 
 ## Introduction
 
